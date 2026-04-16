@@ -1,0 +1,20 @@
+#IMPORTANTE!!!!!!
+#variables de acceso sensibles
+.env
+
+#ignoramos un archivo especifico
+machete.txt
+
+#Ignoramos todos los TXT
+*.txt
+
+*.pdf
+
+#ignoramos carpeta completa
+/node_modules
+
+node_modules/
+
+/dist
+
+
