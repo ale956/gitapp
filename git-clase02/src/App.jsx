@@ -5,8 +5,10 @@ import heroImg from './assets/hero.png'
 import './App.css'
 // importamos el componete Navbar que creamos en el ejercicio anterior
 import Navbar from './componentes/Navbar'
+<Navbar />
 
 function App() {
+
   const [count, setCount] = useState(0)
 
   return (
@@ -117,6 +119,7 @@ function App() {
       <div className="ticks"></div>
       <section id="spacer"></section>
     </>
+    
   )
 }
 
